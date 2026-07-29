@@ -1,0 +1,9 @@
+Inventory test CSV
+
+name,quantity,price,category,supplier,last_updated
+Laptop,3,999.99,electronics,Dell,28/07/26
+Gaming Mouse,12,49.99,electronics,Logitech,28/07/26
+Coffee Maker,4,79.99,home & kitchen,Keurig,27/07/26
+Office Chair,8,199.99,office supplies,Staples,26/07/26
+Running Shoes,15,89.99,clothing,Nike,25/07/26
+Protein Bars,2,24.99,food & drinks,Quest,24/07/26
